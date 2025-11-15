@@ -1,0 +1,162 @@
+/* ---------- Global ---------- */
+html, body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333;
+}
+h2 { font-weight:400; }
+h4 { color:#2b2b2b; font-weight:400; text-align:left; }
+
+/* ---------- Navbar (near-black) ---------- */
+.navbar-overlay{
+  position:absolute; top:12px; left:50%; transform:translateX(-50%);
+  width:calc(100% - 40px); max-width:1140px;
+  background:#222;
+  border-radius:6px; z-index:10;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+
+/* Link look + hover/active behavior */
+.navbar-overlay .navbar-brand,
+.navbar-overlay .nav-link { color:#fff !important; }
+.navbar-overlay .nav-link{
+  position:relative;
+  opacity:.75;
+  padding:8px 14px;
+  border-radius:4px;
+  transition:all .25s ease;
+  font-weight:500;
+  letter-spacing:.3px;
+}
+.navbar-overlay .nav-link:hover{
+  background:rgba(0,0,0,.6);
+  opacity:1;
+}
+.navbar-overlay .nav-link.active{
+  background:#000;
+  opacity:1;
+}
+.navbar-overlay .dropdown-menu{
+  background:#151515; border:1px solid #2b2b2b;
+}
+.navbar-overlay .dropdown-item{ color:#e8e8e8; }
+.navbar-overlay .dropdown-item:hover{ background:#222; }
+
+/* ---------- Brand ---------- */
+.vecta-word{
+  font-family: "Audiowide", system-ui, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: .02em;
+}
+.navbar-overlay .navbar-brand{
+  padding:4px 6px;
+  border-radius:6px;
+}
+
+/* ---------- Hero (container width) ---------- */
+.hero-wrap{ position:relative; }
+.hero-frame{ border-radius:6px; overflow:hidden; box-shadow:0 6px 24px rgba(0,0,0,.15); }
+.hero-carousel .carousel-item img{ width:100%; height:420px; object-fit:cover; }
+
+/* ---------- Caption lower but not touching dots ---------- */
+.caption-center{
+  top:75%;
+  bottom:auto; transform:translateY(-50%);
+  text-align:center;
+}
+.caption-center h1{
+  font-size:2.2rem; font-weight:700;
+  text-shadow:0 2px 8px rgba(0,0,0,.55);
+}
+.caption-center p{
+  font-size:1rem; margin-bottom:.6rem;
+  text-shadow:0 1px 6px rgba(0,0,0,.45);
+}
+.caption-center .btn{ margin-bottom:30px; }
+
+/* ---------- Softer blue---------- */
+:root{ --vc-primary:#2c6fb3; }
+
+.btn-primary{
+  --bs-btn-color:#fff;
+  --bs-btn-bg:var(--vc-primary);
+  --bs-btn-border-color:var(--vc-primary);
+  --bs-btn-hover-bg:#245a94;
+  --bs-btn-hover-border-color:#245a94;
+}
+.nav-tabs .nav-link,
+a { color:var(--vc-primary); }
+
+/* ---------- Chevrons: thicker, translucent, geometric ---------- */
+.carousel-control-prev, .carousel-control-next{ width:8%; opacity:.95; }
+.carousel-control-prev-icon{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 32 32'%3E%3Cpath d='M19 6 L10 16 L19 26' stroke='rgba(255,255,255,0.68)' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.carousel-control-next-icon{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 32 32'%3E%3Cpath d='M13 6 L22 16 L13 26' stroke='rgba(255,255,255,0.68)' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* ---------- Indicators: outline circles; active solid white ---------- */
+.carousel-indicators [data-bs-target]{
+  width:10px; height:10px; border-radius:50%;
+  background:transparent; border:2px solid rgba(255,255,255,.95); opacity:1;
+}
+.carousel-indicators .active{ background:#fff; border-color:#fff; }
+
+/* ---------- Column body copy (Home) ---------- */
+.col-copy p{ color:#4e4e4e; line-height:1.6; font-size:.95rem; }
+
+/* ---------- Tabs (Home - Our Solutions): plain look ---------- */
+.tabs-plain .tab-pane{
+  padding-top:.75rem;
+  border-top:1px solid #e6e6e6;
+}
+.tabs-plain .btn{ display:none; }
+
+/* ---------- Testimonials buttons ---------- */
+.testi-buttons{ display:flex; gap:.5rem; flex-wrap:wrap; }
+.testi-buttons .btn{ min-width:140px; }
+
+/* ---------- Solutions page: Quick Nav styling ---------- */
+.quick-nav-title{
+  font-size:1.15rem;
+  font-weight:500;
+  margin-bottom:.75rem;
+}
+
+/* Compact stretched pill */
+.quick-nav .nav-link{
+  display:inline-block;
+  width: 160px;              
+  padding: 0.32rem 0.6rem;   
+  border-radius: 0.30rem;
+  margin-bottom: 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--vc-primary);
+  background: transparent;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.quick-nav .nav-link:hover{
+  background: rgba(44,111,179,0.10);
+}
+
+.quick-nav .nav-link.active{
+  background: var(--vc-primary);
+  color: #fff;
+}
+
+/* ---------- Solutions page ---------- */
+.solution-panel{ display:none; }
+.solution-panel.active{ display:block; }
+
+/* Only the active solution heading should be bold */
+.solution-panel h4{ font-weight:400; }
+.solution-panel.active h4{ font-weight:700; }
+
+/* ---------- Footer rule lighter ---------- */
+footer hr{ border:0; border-top:1px solid rgba(0,0,0,.12); }
+footer{ font-size:.95rem; }
